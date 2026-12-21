@@ -363,7 +363,7 @@ Academic Session: 2026–27
 | Contributor | Profile |
 |---|---|
 | Jagdish Chandra Bhatt | [GitHub](https://github.com/gitbyjay25) |
-| Saurabh Singh Bisht | Contributor |
+| Saurabh Singh Bisht | [GitHub](https://github.com/Saurabhbisht07) |
 | Rishant Bhatt | Contributor |
 | Vijay Singh | Contributor |
 
